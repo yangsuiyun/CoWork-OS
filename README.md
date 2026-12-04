@@ -45,13 +45,13 @@
 |---|---:|
 | GitHub stars | 562 |
 | GitHub forks | 108 |
-| Installer/server downloads | 4,407 |
-| Download delta | +96 |
-| npm downloads, last week | 68 |
+| Installer/server downloads | 4,485 |
+| Download delta | +78 |
+| npm downloads, last week | 59 |
 | GitHub views, last 14-ish days | unavailable |
 | GitHub clones, last 14-ish days | unavailable |
 
-Generated 2026-12-03T02:16:28.222Z. These are public GitHub/npm adoption signals, not active-user or in-app telemetry numbers. [Full report](docs/public-adoption-stats.md).
+Generated 2026-12-04T04:16:41.508Z. These are public GitHub/npm adoption signals, not active-user or in-app telemetry numbers. [Full report](docs/public-adoption-stats.md).
 <!-- COWORK_PUBLIC_ADOPTION_STATS_END -->
 
 <p align="center">
