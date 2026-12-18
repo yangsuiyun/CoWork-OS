@@ -1,6 +1,6 @@
 # Public Adoption Stats
 
-Generated at: 2026-12-17T09:50:39.900Z
+Generated at: 2026-12-18T09:36:31.646Z
 
 These numbers are acquisition and download-intent signals for CoWork OS. They do **not** measure active users, first launch, successful task completion, model configuration, retention, prompts, files, emails, or any in-app content.
 
@@ -8,18 +8,18 @@ These numbers are acquisition and download-intent signals for CoWork OS. They do
 
 | Metric | Value |
 |---|---:|
-| GitHub stars | 578 |
-| GitHub forks | 118 |
+| GitHub stars | 580 |
+| GitHub forks | 119 |
 | GitHub watchers | 3 |
-| GitHub open issues | 9 |
+| GitHub open issues | 8 |
 | Latest release | v0.5.64 |
 | Latest release date | 2026-12-05 |
-| Installer/server downloads, lifetime | 11,624 |
-| Installer/server downloads, since previous snapshot | 59 |
+| Installer/server downloads, lifetime | 11,708 |
+| Installer/server downloads, since previous snapshot | 84 |
 | npm latest version | 0.5.64 |
-| npm downloads, last day | 7 |
-| npm downloads, last week | 515 |
-| npm downloads, last month | 1,750 |
+| npm downloads, last day | 63 |
+| npm downloads, last week | 571 |
+| npm downloads, last month | 1,619 |
 | GitHub views, last 14-ish days | unavailable |
 | GitHub clones, last 14-ish days | unavailable |
 
@@ -27,21 +27,21 @@ These numbers are acquisition and download-intent signals for CoWork OS. They do
 
 | Platform | Lifetime downloads | Delta |
 |---|---:|---:|
-| macos | 8,731 | +18 |
-| server | 265 | +0 |
-| windows | 2,628 | +41 |
+| macos | 8,750 | +19 |
+| server | 267 | +2 |
+| windows | 2,691 | +63 |
 
 ## Recent Release Assets
 
 | Release | Asset | Platform | Downloads | Delta |
 |---|---|---|---:|---:|
-| v0.5.64 | CoWork-OS-0.5.64-arm64-mac.zip | macos | 5,901 | +10 |
-| v0.5.64 | CoWork-OS-0.5.64-arm64.dmg | macos | 168 | +6 |
-| v0.5.64 | cowork-os-server-linux-x64-v0.5.64.tar.gz | server | 22 | +0 |
-| v0.5.64 | CoWork-OS-Setup-0.5.64.exe | windows | 561 | +41 |
-| v0.5.64 | registry-packages-0.5.64-2cab177538bedd99903418b4db97c3e3db573fb1.tar.gz | server | 15 | +0 |
-| v0.5.63 | CoWork-OS-0.5.63-arm64-mac.zip | macos | 654 | +1 |
-| v0.5.63 | CoWork-OS-0.5.63-arm64.dmg | macos | 152 | +1 |
+| v0.5.64 | CoWork-OS-0.5.64-arm64-mac.zip | macos | 5,912 | +11 |
+| v0.5.64 | CoWork-OS-0.5.64-arm64.dmg | macos | 176 | +8 |
+| v0.5.64 | cowork-os-server-linux-x64-v0.5.64.tar.gz | server | 23 | +1 |
+| v0.5.64 | CoWork-OS-Setup-0.5.64.exe | windows | 624 | +63 |
+| v0.5.64 | registry-packages-0.5.64-2cab177538bedd99903418b4db97c3e3db573fb1.tar.gz | server | 16 | +1 |
+| v0.5.63 | CoWork-OS-0.5.63-arm64-mac.zip | macos | 654 | +0 |
+| v0.5.63 | CoWork-OS-0.5.63-arm64.dmg | macos | 152 | +0 |
 | v0.5.63 | cowork-os-server-linux-x64-v0.5.63.tar.gz | server | 33 | +0 |
 | v0.5.63 | CoWork-OS-Setup-0.5.63.exe | windows | 607 | +0 |
 | v0.5.63 | registry-packages-0.5.63-e81d2a14a0df6082b9aeaab7ce6cac6175f25af4.tar.gz | server | 21 | +0 |
